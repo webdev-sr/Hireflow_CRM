@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap');
+:root { --ink: #16324f; --accent: #1f5fbf; --bg: #eef2f6; }
+body { background: var(--bg); color: var(--ink); font-family: 'IBM Plex Sans', system-ui, sans-serif; }
+.topbar { display: flex; flex-wrap: wrap; gap: 1.25rem; padding: .9rem 1.5rem; background: var(--ink); }
+.topbar a { color: #cfdcec; text-decoration: none; }
+.topbar a.active { color: #fff; text-decoration: underline; }
+.topbar .brand { font-weight: 700; margin-right: auto; }
+.topbar-user { color: #e6eef7; font-size: .9rem; }
+.btn-primary { --bs-btn-bg: var(--accent); --bs-btn-border-color: var(--accent); }
+.launch { padding: 4rem 0; max-width: 40rem; }
+.launch h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); font-weight: 700; }
+.sheet { background: #fff; border: 1px solid #d3dde8; border-radius: 6px; padding: 1.5rem; max-width: 52rem; margin-bottom: 1.25rem; }
+.score { font-size: 2rem; font-weight: 700; }
+.ledger td:first-child { text-transform: capitalize; font-weight: 600; }
+.ledger .hit td:first-child { box-shadow: inset 4px 0 #1d8a55; }
+.ledger .miss td:first-child { box-shadow: inset 4px 0 #c0392b; }

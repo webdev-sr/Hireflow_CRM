@@ -1,0 +1,53 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python / virtual environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local SQLite / Beat schedule databases
+*.sqlite3
+*.sqlite3-journal
+db.sqlite3
+*.db
+celerybeat-schedule*
+
+# Node / frontend build artifacts
+node_modules/
+dist/
+dist-ssr/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Uploaded files / media
+media/
+uploads/
+uploaded_files/
+protected_uploads/
+
+# Logs & temp
+*.log
+tmp/
+
+# Local docs
+docs/
+HireFlow Antigravity Build Prompts.md
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
